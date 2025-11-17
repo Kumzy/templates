@@ -24,13 +24,13 @@ $ uvx create-litestar@latest my-app -t plugin
 
 Name | Description | Command   |
 -----|-------------|-----------|
-[Litestar](https://github.com/Kumzy/templates/templates/litestar) | Starter for an API | `uvx create-litestar@latest -t litestar` |
-[Plugin](https://github.com/Kumzy/templates/templates/plugin) | Starter for a plugin | `uvx create-litestar@latest -t plugin` |
-[Middleware](https://github.com/Kumzy/templates/templates/middleware) | Starter for a middleware| `uvx create-litestar@latest -t middleware` |
+[Litestar](templates/litestar) | Starter for an API | `uvx create-litestar@latest -t litestar` |
+[Plugin](templates/plugin) | Starter for a plugin | `uvx create-litestar@latest -t plugin` |
+[Middleware](templates/middleware) | Starter for a middleware| `uvx create-litestar@latest -t middleware` |
 
 ## Contribution
 
-Each template is maintained in a folder (see [templates](https://github.com/Kumzy/templates/templates)).
+Each template is maintained in a folder (see [templates](templates)).
 For improvements, please open a Pull Request.
 
 ## License
